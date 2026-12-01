@@ -1,0 +1,21 @@
+# CineBook QA checklist
+
+- [ ] Open `index.html`; no broken navigation.
+- [ ] Click each featured movie; correct details page opens.
+- [ ] Search movies by title and genre.
+- [ ] Filter by each genre; verify empty state.
+- [ ] Select a movie and continue to showtime.
+- [ ] Select a date and time; continue without time is blocked.
+- [ ] Try booked seats; they remain disabled.
+- [ ] Select/deselect seats; total updates.
+- [ ] Select 8 seats; 9th seat is blocked.
+- [ ] Verify premium (A/B) and standard seat prices.
+- [ ] Submit empty customer form; browser validation blocks it.
+- [ ] Submit invalid email; browser validation blocks it.
+- [ ] Review all booking details and total.
+- [ ] Confirm booking; unique booking code appears.
+- [ ] Print confirmation.
+- [ ] Open confirmation directly without booking; helpful empty state appears.
+- [ ] Check responsive layout at 375px, 768px and desktop widths.
+- [ ] Keyboard navigate the menu, movie cards, seats and forms.
+- [ ] Verify reduced-motion preference is respected.
